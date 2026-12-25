@@ -15,6 +15,7 @@ tags:
 
 ## Latent-variable models
 
+- **Helmholtz machine** - A recognition network approximates the posterior, giving a variational lower bound on log likelihood. Wake-sleep trains the generator on inferred causes and recognition on generated samples. Its updates need not improve a shared objective. [Dayan et al. 1995](<https://www.cs.toronto.edu/~hinton/absps/helmholtz.pdf> "The Helmholtz Machine; Neural Computation").
 - **Variational autoencoders** - Learns a generative model and an approximate posterior together by optimizing a variational lower bound. Reparameterization enables stochastic gradients through continuous latent samples. [Kingma and Welling 2014](<https://arxiv.org/abs/1312.6114> "Auto-Encoding Variational Bayes; ICLR").
     - **Importance-weighted autoencoders** - Uses multiple posterior samples and importance weighting to tighten the VAE likelihood bound. Changes the training objective while retaining a generative network and recognition model. [Burda et al. 2016](<https://arxiv.org/abs/1509.00519> "Importance Weighted Autoencoders; ICLR").
     - **VAEs for images, labels, and captions** - Combines an image encoder and generative decoder with label or caption models. Supports learning from images with or without associated annotations. [Pu et al. 2016](<https://papers.nips.cc/paper/6528-variational-autoencoder-for-deep-learning-of-images-labels-and-captions.pdf> "Variational Autoencoder for Deep Learning of Images, Labels and Captions; NeurIPS").
